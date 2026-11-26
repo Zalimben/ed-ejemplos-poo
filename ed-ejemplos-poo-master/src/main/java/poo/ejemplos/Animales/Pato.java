@@ -36,4 +36,5 @@ public class Pato
     public void correr() {
         System.out.println(nombre + " está caminando.");
     }
+
 }

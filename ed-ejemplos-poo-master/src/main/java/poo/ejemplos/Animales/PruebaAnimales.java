@@ -46,6 +46,7 @@ public class PruebaAnimales {
         for (Animal animal : animales) {
             animal.emitirSonido();
             animal.moverse();
+            System.out.println();
         }
     }
 

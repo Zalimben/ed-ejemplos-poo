@@ -8,24 +8,6 @@ Este repositorio contiene ejemplos sencillos para ilustrar conceptos de Programa
 - Java 8 (1.8) o superior
 - Apache Maven 3.x
 
-## Estructura del proyecto
-
-- Paquete `edatos.ejemplosPOO.Animales`
-  - Clases: `Animales` (base), `Perro`, `Gato`, `Lobo`, `Humano`, `Yaguarete`.
-  - Interfaces: `Caninos`, `Felinos`, `Taxonomia`.
-  - Demo: `PruebaAnimales`.
-
-- Paquete `edatos.ejemplosPOO.Figuras`
-  - Clases/Abstractas: `Figura`, `Circulo`, `Rectangulo`, `Cuadrado`.
-  - Interfaces: `Dibujable`.
-  - Incluye métodos de área y perímetro y una clase `Prueba` de ejemplo.
-
-- Paquete `edatos.ejemplosPOO.Personales`
-  - Subpaquete `interfaces`: `Caminante`, `Trabajador`.
-  - Subpaquete `usoInterfaces` (modelos y demos):
-    - Modelos: `Persona`, `Empleado`, `EmpleadoHora` (compila como `EmpHora`), `Funcionario`, `Gerente`, `Jefe`, `Vendedor`, `Medicamento`.
-    - Pruebas/demos: `TestPersona`, `TestEmpleados`, `TestInterfaces`, `TestMedicamento`.
-
 ## Cómo compilar
 
 ```bash

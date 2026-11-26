@@ -1,6 +1,10 @@
 
 package poo.ejemplos.Personales.usoInterfaces;
 
+import java.util.Date;
+import poo.ejemplos.Personales.interfaces.Caminante;
+import poo.ejemplos.Personales.interfaces.Trabajador;
+
 /**
  * Adaptación de la clase de ejemplo POO publicada por el Prof. Claudio Barua en
  * el aula virtual de Est. de Datos, FP-UNA
@@ -8,7 +12,7 @@ package poo.ejemplos.Personales.usoInterfaces;
  * @author dezeta
  *
  */
-public class Jefe extends Empleado {
+public class Jefe extends Empleado implements Trabajador, Caminante {
 	public static final int SOBRE_SUELDO = SALARIO_MINIMO;
 
 	public Jefe() {
@@ -29,4 +33,38 @@ public class Jefe extends Empleado {
 		return "Jefe{" + super.toString() + '}';
 	}
 
+	@Override
+	public Date marcarEntrada() {
+		return null;
+	}
+
+	@Override
+	public Date marcarSalida() {
+		return null;
+	}
+
+	@Override
+	public void trabajar() {
+
+	}
+
+	@Override
+	public int cobrarSalario() {
+		return 0;
+	}
+
+	@Override
+	public void caminar(int pasos) {
+
+	}
+
+	@Override
+	public void trotar(float km) {
+
+	}
+
+	@Override
+	public void correr(float km) {
+
+	}
 }

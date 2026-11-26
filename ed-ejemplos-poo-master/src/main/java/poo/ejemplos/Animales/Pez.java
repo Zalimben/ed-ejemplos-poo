@@ -11,12 +11,12 @@ public class Pez
     }
 
     public Pez(String nombre, String alimento, int edad) {
-        super(nombre, alimento, edad);
+        super(nombre, "Pisces", alimento, edad);
     }
 
     @Override
     public void emitirSonido() {
-        System.out.println("...");
+        System.out.println(" blu blu blu");
     }
 
     @Override

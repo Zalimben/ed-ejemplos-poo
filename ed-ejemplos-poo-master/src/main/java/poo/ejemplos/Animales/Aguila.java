@@ -14,7 +14,7 @@ public class Aguila extends Animal implements Volador {
 
     @Override
     public void emitirSonido() {
-        System.out.println("Grito de águila");
+        System.out.println("Caa Caa");
     }
 
     @Override
