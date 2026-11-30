@@ -8,7 +8,7 @@ tres paquetes principales:
 Incluye clases que representan diferentes tipos de animales, demostrando conceptos como herencia,
 polimorfismo y encapsulamiento.
 
-- Clases: `Animal` (clase base), `Perro`, `Gato`, `Humano`, `Aguila`, `Pato`, `Pez`.
+- Clases: `Animal` (clase abstracta), `Canino`, `Felino`, `Perro`, `Gato`, `Humano`, `Aguila`, `Pato`, `Pez`.
 - Subpaquete `interfaces`:
   - Interfaces: `Corredor`, `Nadador`, `Volador`.
 - Clase de prueba: `PruebaAnimales`.
@@ -18,7 +18,7 @@ polimorfismo y encapsulamiento.
 Contiene clases para modelar figuras geométricas, mostrando el uso de interfaces y clases
 abstractas.
 
-- Ejemplo de clases: `Figura`, `Circulo`, `Rectangulo`, `Cuadrado`.
+- Ejemplo de clases: `Figura`, `Circulo`, `Rectangulo`, `Cuadrado`, `Fractal`.
 - Interfaces: `Dibujable`.
 - Implementación de métodos para calcular área y perímetro.
 
@@ -31,11 +31,10 @@ y pruebas simples. Se divide en varios subpaquetes:
   - Interfaces: `Caminante`, `Trabajador`.
 
 - Subpaquete `usoInterfaces` (ejemplos de uso de interfaces y jerarquía de empleados/personas):
-  - Clases base y modelos: `Persona`, `Empleado`, `EmpHora`, `Funcionario`, `Gerente`, `Jefe`, `Vendedor`, `Medicamento`.
+  - Clases base y modelos: `Persona`, `Empleado`, `EmpleadoHora`, `Funcionario`, `Gerente`, `Jefe`, `Vendedor`, `Medicamento`.
   - Clases de prueba: `TestPersona`, `TestEmpleados`, `TestInterfaces`, `TestMedicamento`.
 
 Estos ejemplos muestran cómo:
 - Definir y usar interfaces propias (p. ej., `Caminante`, `Trabajador`).
 - Implementar herencia y polimorfismo entre tipos de empleados y personas.
 - Organizar el código en subpaquetes temáticos para mantener la cohesión.
-

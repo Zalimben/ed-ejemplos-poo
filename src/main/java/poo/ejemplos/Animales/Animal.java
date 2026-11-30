@@ -8,11 +8,19 @@ package poo.ejemplos.Animales;
 public abstract class Animal {
 
     protected String nombre;
+    protected String nombreCientifico;
     protected String alimento;
     protected int edad;
 
     public Animal(String nombre, String alimento, int edad) {
         this.nombre = nombre;
+        this.alimento = alimento;
+        this.edad = edad;
+    }
+
+    public Animal(String nombre, String nombreCientifico, String alimento, int edad) {
+        this.nombre = nombre;
+        this.nombreCientifico = nombreCientifico;
         this.alimento = alimento;
         this.edad = edad;
     }

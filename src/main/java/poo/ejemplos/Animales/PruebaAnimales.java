@@ -9,7 +9,10 @@ package poo.ejemplos.Animales;
  */
 public class PruebaAnimales {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
+
+        System.out.println("Prueba de Animales");
+        System.out.println();
 
         Perro rocky = new Perro();
         System.out.println("Nombre: " + rocky.getNombre());
@@ -33,6 +36,7 @@ public class PruebaAnimales {
         System.out.println();
 
         Humano finn = new Humano("Finn");
+        System.out.println("Nombre: " + finn.getNombre());
         System.out.println("Alimento: " + finn.alimento);
         System.out.println();
 
@@ -47,6 +51,7 @@ public class PruebaAnimales {
         for (Animal animal : animales) {
             animal.emitirSonido();
             animal.moverse();
+            System.out.println("---");
         }
     }
 

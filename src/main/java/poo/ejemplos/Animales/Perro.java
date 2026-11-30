@@ -1,24 +1,24 @@
 package poo.ejemplos.Animales;
 
-import poo.ejemplos.Animales.interfaces.Corredor;
-
 /**
  * Clase que representa un perro.
  *
  * @author szalimben
  */
-public class Perro extends Animal implements Corredor {
+public class Perro extends Canino {
+
+    public static final String ESPECIE = "Familiaris";
 
     public Perro() {
-        super("Firulais", "Pollito", 0);
+        super("Firulais", ESPECIE, "Pollito", 0);
     }
 
     public Perro(String nombre) {
-        super(nombre, "Pollito", 0);
+        super(nombre, ESPECIE, "Pollito", 0);
     }
 
     public Perro(String nombre, String alimento) {
-        super(nombre, alimento, 0);
+        super(nombre, ESPECIE, alimento, 0);
     }
 
     public String getNombre() {
@@ -35,8 +35,4 @@ public class Perro extends Animal implements Corredor {
         correr();
     }
 
-    @Override
-    public void correr() {
-        System.out.println(nombre + " está corriendo.");
-    }
 }

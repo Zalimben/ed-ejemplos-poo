@@ -19,19 +19,23 @@ class Pez
 class Volador {
 <<Interface>>
 }
+class Canino
+class Felino
 
 Aguila  -->  Animal
 Aguila  ..>  Volador
-Gato  -->  Animal
-Gato  ..>  Corredor
+Gato  -->  Felino
 Humano  -->  Animal
 Humano  ..>  Corredor
 Pato  -->  Animal
 Pato  ..>  Corredor
 Pato  ..>  Nadador
 Pato  ..>  Volador
-Perro  -->  Animal
-Perro  ..>  Corredor
+Canino  -->  Animal
+Canino  ..>  Corredor
+Felino  -->  Animal
+Felino  ..>  Corredor
+Perro  -->  Canino
 Pez  -->  Animal
 Pez  ..>  Nadador
 ```

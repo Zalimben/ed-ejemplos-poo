@@ -11,25 +11,6 @@ encapsulamiento y uso de interfaces.
 - Java 8 (1.8) o superior
 - Apache Maven 3.x
 
-## Estructura del proyecto
-
-- Paquete `poo.ejemplos.Animales`
-    - Clases/abstracta: `Animal` (base), `Perro`, `Gato`, `Humano`, `Aguila`, `Pato`, `Pez`.
-    - Subpaquete `interfaces`: `Volador`, `Corredor`, `Nadador`.
-    - Demo: `PruebaAnimales` (clase con método main que demuestra polimorfismo y uso de las clases).
-
-- Paquete `edatos.ejemplosPOO.Figuras`
-    - Clases/Abstractas: `Figura`, `Circulo`, `Rectangulo`, `Cuadrado`.
-    - Interfaces: `Dibujable`.
-    - Incluye métodos de área y perímetro y una clase `Prueba` de ejemplo.
-
-- Paquete `edatos.ejemplosPOO.Personales`
-    - Subpaquete `interfaces`: `Caminante`, `Trabajador`.
-    - Subpaquete `usoInterfaces` (modelos y demos):
-        - Modelos: `Persona`, `Empleado`, `EmpleadoHora` (compila como `EmpHora`), `Funcionario`, `Gerente`, `Jefe`,
-          `Vendedor`, `Medicamento`.
-        - Pruebas/demos: `TestPersona`, `TestEmpleados`, `TestInterfaces`, `TestMedicamento`.
-
 ## Cómo compilar
 
 ```bash
@@ -49,7 +30,7 @@ java -cp target/classes poo.ejemplos.Animales.PruebaAnimales
 Ejecutar la demo de figuras:
 
 ```bash
-java -cp target/classes Figuras.poo.ejemplos.Prueba
+java -cp target/classes poo.ejemplos.Figuras.Prueba
 ```
 
 Nota: Si es la primera vez, ejecute antes `mvn package` para compilar.
@@ -59,8 +40,6 @@ Nota: Si es la primera vez, ejecute antes `mvn package` para compilar.
 ```bash
 mvn test
 ```
-
-El proyecto usa JUnit 3.8.1 y contiene una prueba básica en `src/test/java`.
 
 ## Modificador `final` en Java
 

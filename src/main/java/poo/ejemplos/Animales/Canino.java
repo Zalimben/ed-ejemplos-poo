@@ -1,6 +1,8 @@
 package poo.ejemplos.Animales;
 
-public class Canino extends Animal {
+import poo.ejemplos.Animales.interfaces.Corredor;
+
+public class Canino extends Animal implements Corredor {
 
     public static final String GENERO = "Canis";
 
@@ -20,5 +22,10 @@ public class Canino extends Animal {
     @Override
     public void moverse() {
         System.out.println(nombre + " está moviéndose.");
+    }
+
+    @Override
+    public void correr() {
+        System.out.println(nombre + " está corriendo.");
     }
 }

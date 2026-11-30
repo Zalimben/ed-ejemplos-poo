@@ -1,29 +1,24 @@
 package poo.ejemplos.Animales;
 
-import poo.ejemplos.Animales.interfaces.Corredor;
-
 /**
  * Clase que representa un gato.
  *
  * @author szalimben
  */
-public class Gato extends Animal implements Corredor {
+public class Gato extends Felino {
+
+    public static final String ESPECIE = "Catus";
 
     public Gato() {
-        super("Michi", "Whiskas", 0);
+        super("Michi", ESPECIE, "Whiskas", 0);
     }
 
     public Gato(String nombre) {
-        super(nombre, "Whiskas", 0);
+        super(nombre, ESPECIE, "Whiskas", 0);
     }
 
     public String getNombre() {
         return this.nombre;
-    }
-
-    @Override
-    public void correr() {
-        System.out.println(nombre + " está corriendo.");
     }
 
     @Override

@@ -10,11 +10,11 @@ import poo.ejemplos.Animales.interfaces.Corredor;
 public class Humano extends Animal implements Corredor {
 
     public Humano(String nombre) {
-        super(nombre, "Todo", 0);
+        super(nombre, "Homo Sapiens", "Todo", 0);
     }
 
     public Humano(String nombre, String alimento, int edad) {
-        super(nombre, alimento, edad);
+        super(nombre, "Homo Sapiens", alimento, edad);
     }
 
     public String getNombre() {
