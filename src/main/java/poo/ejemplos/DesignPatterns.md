@@ -2,7 +2,7 @@
 
 A pattern is a general reusable solution to a commonly occurring problem within a given context in software design. A design pattern isn't a finished design that can be transformed directly into code. It is a description or template for how to solve a problem that can be used in many different situations.
 
-### Strategy Pattern
+## Strategy Pattern
 
 The Strategy Pattern is a behavioral design pattern that allows you to define a family of algorithms, encapsulate each one, and make them interchangeable. The Strategy Pattern lets the algorithm vary independently of clients that use it.
 
@@ -22,3 +22,10 @@ Design principles are **guidelines** that help developers create software that i
 
 > Favor composition over inheritance. Composition allows you to create complex objects by combining simpler objects, rather than creating a complex class hierarchy. This makes your code more flexible and easier to maintain, as you can change the behavior of an object by changing the objects it is composed of, rather than changing the class hierarchy.
 
+## Observer Pattern
+
+The Observer Pattern is a behavioral design pattern that allows you to define a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically. The Observer Pattern is useful in situations where you have a subject that needs to notify multiple observers of changes in its state.
+
+### Design Principles
+
+Strive for loosely coupled designs between objects that interact. Loosely coupled designs allow for greater flexibility and extensibility, as changes to one object do not affect other objects that depend on it. This makes your code more maintainable and easier to modify over time.

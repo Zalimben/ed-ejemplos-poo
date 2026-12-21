@@ -1,8 +1,11 @@
-# Ejemplos POO en Java
+# Ejemplos POO, patrones y principios de diseño en Java
 
-Este repositorio contiene ejemplos sencillos para ilustrar conceptos de Programación Orientada a Objetos (POO) en Java.
-El código está organizado en paquetes temáticos con clases e interfaces que muestran herencia, polimorfismo,
-encapsulamiento y uso de interfaces.
+Este repositorio tiene como objetivo **enseñar Programación Orientada a Objetos (POO), patrones de diseño y principios de diseño de software** mediante ejemplos prácticos en Java.
+
+El código está organizado en paquetes temáticos para facilitar el estudio de conceptos fundamentales como
+encapsulamiento, abstracción, herencia, polimorfismo e interfaces. Los ejemplos también muestran cómo aplicar
+composición, principios de diseño y patrones como Strategy para reducir el acoplamiento y construir soluciones
+más flexibles y mantenibles.
 
 Última actualización: 2026-06-23
 

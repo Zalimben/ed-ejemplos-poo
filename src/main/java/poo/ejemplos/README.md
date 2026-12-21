@@ -1,40 +1,24 @@
-# Proyecto de Ejemplos POO
+# Ejemplos de Programación Orientada a Objetos
 
-Este proyecto contiene ejemplos de Programación Orientada a Objetos (POO) en Java, organizados en
-tres paquetes principales:
+Este repositorio tiene como objetivo **enseñar programación orientada a objetos (POO), patrones de diseño y principios de diseño de software** mediante ejemplos prácticos escritos en Java.
 
-## Paquete `Animales`
+Los ejemplos permiten observar cómo se aplican conceptos fundamentales como clases, objetos, encapsulamiento, herencia, polimorfismo, abstracción e interfaces. También presentan cómo algunos principios y patrones ayudan a construir programas más flexibles, reutilizables y fáciles de mantener.
 
-Incluye clases que representan diferentes tipos de animales, demostrando conceptos como herencia,
-polimorfismo y encapsulamiento.
+## Contenido
 
-- Clases: `Animal` (clase abstracta), `Canino`, `Felino`, `Perro`, `Gato`, `Humano`, `Aguila`, `Pato`, `Pez`.
-- Subpaquete `interfaces`:
-  - Interfaces: `Corredor`, `Nadador`, `Volador`.
-- Clase de prueba: `PruebaAnimales`.
+- [Figuras](Figuras/README.md): abstracción, herencia, polimorfismo e interfaces.
+- [Animales](Animales/README.md): jerarquías de clases e implementación de capacidades.
+- [Personales](Personales/README.md): clases, interfaces y diferentes formas de modelar roles.
+- [The Duck App](TheDuckApp/README.md): composición y el patrón Strategy.
+- [The Weather Station](TheWeatherStation/README.md): observador y el patrón Observer.
+- [Patrones y principios](DesignPatterns.md): explicación de patrones de diseño y principios aplicados en los ejemplos.
 
-## Paquete `Figuras`
+## Objetivos de aprendizaje
 
-Contiene clases para modelar figuras geométricas, mostrando el uso de interfaces y clases
-abstractas.
+- Comprender los conceptos básicos y las relaciones entre objetos.
+- Identificar cuándo usar herencia, composición e interfaces.
+- Reconocer responsabilidades y dependencias en una solución orientada a objetos.
+- Aplicar principios de diseño y patrones para resolver problemas recurrentes.
+- Leer código Java organizado en paquetes y relacionarlo con diagramas y ejercicios.
 
-- Ejemplo de clases: `Figura`, `Circulo`, `Rectangulo`, `Cuadrado`, `Fractal`.
-- Interfaces: `Dibujable`.
-- Implementación de métodos para calcular área y perímetro.
-
-## Paquete `Personales`
-
-Reúne ejemplos adicionales creados para practicar interfaces, herencia, organización por paquetes
-y pruebas simples. Se divide en varios subpaquetes:
-
-- Subpaquete `interfaces`:
-  - Interfaces: `Caminante`, `Trabajador`.
-
-- Subpaquete `usoInterfaces` (ejemplos de uso de interfaces y jerarquía de empleados/personas):
-  - Clases base y modelos: `Persona`, `Empleado`, `EmpleadoHora`, `Funcionario`, `Gerente`, `Jefe`, `Vendedor`, `Medicamento`.
-  - Clases de prueba: `TestPersona`, `TestEmpleados`, `TestInterfaces`, `TestMedicamento`.
-
-Estos ejemplos muestran cómo:
-- Definir y usar interfaces propias (p. ej., `Caminante`, `Trabajador`).
-- Implementar herencia y polimorfismo entre tipos de empleados y personas.
-- Organizar el código en subpaquetes temáticos para mantener la cohesión.
+Los materiales son principalmente didácticos y están pensados para estudiar, ejecutar y modificar los ejemplos como parte de prácticas de POO y diseño de software.
