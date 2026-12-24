@@ -11,6 +11,7 @@ Los ejemplos permiten observar cómo se aplican conceptos fundamentales como cla
 - [Personales](Personales/README.md): clases, interfaces y diferentes formas de modelar roles.
 - [The Duck App](TheDuckApp/README.md): composición y el patrón Strategy.
 - [The Weather Station](TheWeatherStation/README.md): observador y el patrón Observer.
+- [Starbuzz Coffee](StarbuzzCoffee/README.md): composición dinámica y el patrón Decorator.
 - [Patrones y principios](DesignPatterns.md): explicación de patrones de diseño y principios aplicados en los ejemplos.
 
 ## Objetivos de aprendizaje
