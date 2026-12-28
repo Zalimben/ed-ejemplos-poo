@@ -1,8 +1,8 @@
 # OO Design Patterns and Principles
 
-> A pattern is a general reusable solution to a commonly occurring problem within a given context in software design. A design pattern isn't a finished design that can be transformed directly into code. It is a description or template for how to solve a problem that can be used in many different situations.
+A **design pattern** is a general reusable solution to a commonly occurring problem within a given context in software design. A design pattern isn't a finished design that can be transformed directly into code. It is a description or template for how to solve a problem that can be used in many different situations.
 
-> Design principles are **guidelines** that help developers create software that is maintainable, flexible, and scalable. They provide a set of best practices for designing software that is easy to understand, modify, and extend.
+A **design principles** are **guidelines** that help developers create software that is maintainable, flexible, and scalable. They provide a set of best practices for designing software that is easy to understand, modify, and extend.
 
 ## OO Basics 
 
